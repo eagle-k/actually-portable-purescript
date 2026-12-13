@@ -56,7 +56,9 @@ Firefox and other JavaScript runtimes may be included in additional portability 
 
 Non-JavaScript compilation targets are currently outside the scope of this project.
 
-Portability claims must explicitly identify their applicable environments and assumptions. Not every API is expected to be available in every target environment.Principles
+Portability claims must explicitly identify their applicable environments and assumptions. Not every API is expected to be available in every target environment.
+
+## Principles
 
 ### Specification First
 
